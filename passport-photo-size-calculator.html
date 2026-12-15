@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Passport Photo Size Calculator - Pakistan, USA, UK, India | SizeCalcHub</title>
+<meta name="description" content="Free Passport Photo Size Calculator. Check exact passport photo size in pixels, inches & mm for Pakistan, USA, UK, India, Canada. 35x45mm, 2x2 inch & more.">
+<meta name="keywords" content="passport photo size calculator, passport photo size in pixels, 35x45 passport photo, 2x2 passport photo size, pakistan passport photo size">
+<link rel="canonical" href="https://sizecalchub.pages.dev/passport-photo-size-calculator.html">
+<meta property="og:title" content="Passport Photo Size Calculator | SizeCalcHub">
+<meta property="og:description" content="Find your country's exact passport photo size in mm, inches and pixels. Free, instant, no signup.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sizecalchub.pages.dev/passport-photo-size-calculator.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Passport Photo Size Calculator",
+  "url": "https://sizecalchub.pages.dev/passport-photo-size-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is the standard passport photo size in Pakistan?", "acceptedAnswer": {"@type": "Answer", "text": "In Pakistan, the standard passport photo size is 35mm x 45mm (2x2 inch is used for US visa). White background is required."}},
+    {"@type": "Question", "name": "What is passport photo size in pixels?", "acceptedAnswer": {"@type": "Answer", "text": "At 300 DPI, a 35x45mm photo is 413 x 531 pixels. At 600 DPI, it is 827 x 1063 pixels. Our calculator shows all DPI options."}},
+    {"@type": "Question", "name": "Can I print passport photo at home?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, you can print a 4x6 inch paper with multiple passport photos using the sizes from this calculator. Use matte photo paper for best results."}}
+  ]
+}
+</script>
+<style>
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;margin:0;background:#f6f8fb;color:#222;line-height:1.6}.top{background:#0b5cff;color:#fff;padding:28px 16px;text-align:center}.top h1{margin:0 0 8px;font-size:28px}.top p{margin:0;opacity:.9}.wrap{max-width:820px;margin:0 auto;padding:18px 14px}.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 4px 18px rgba(0,0,0,.07);margin-bottom:18px}label{display:block;font-weight:bold;margin:12px 0 6px}select,input{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;font-size:16px}button{width:100%;padding:14px;background:#0b5cff;color:#fff;border:0;border-radius:10px;font-size:17px;font-weight:bold;cursor:pointer;margin-top:16px}button:hover{background:#0848cc}.result{background:#eef4ff;border:1px dashed #0b5cff;border-radius:12px;padding:16px;margin-top:16px;display:none}.result h2{margin-top:0;color:#0b5cff}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.box{background:#fff;border:1px solid #e5e9f2;border-radius:10px;padding:12px}.box b{display:block;color:#555;font-size:13px}.box span{font-size:20px;font-weight:bold}.note{background:#fff8e1;border-left:4px solid #ffb300;padding:12px;border-radius:8px}table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid #e5e9f2;padding:10px;text-align:left}th{background:#0b5cff;color:#fff}a{color:#0b5cff;text-decoration:none}footer{text-align:center;padding:20px;color:#666;font-size:14px}.footer-links a{margin:0 8px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.top h1{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="top">
+<h1>Passport Photo Size Calculator</h1>
+<p>Find your country's exact passport photo size - in mm, inches & pixels. Free & Instant.</p>
+</div>
+
+<div class="wrap">
+<div class="card">
+<p>Are you going to NADRA, Passport Office, or applying for a US / UK visa and worried <b>"My photo will be rejected?"</b> Don't worry. Every country has a different size. Select your country below, and we will tell you the exact size - so your photo is accepted on the first try.</p>
+
+<label>Select Country / Purpose</label>
+<select id="country">
+<option value="pakistan">Pakistan - Passport / CNIC - 35 x 45 mm</option>
+<option value="usa">USA - Passport / Visa - 2 x 2 inch</option>
+<option value="uk">UK - Passport - 35 x 45 mm</option>
+<option value="india">India - Passport - 51 x 51 mm (2x2 inch)</option>
+<option value="canada">Canada - Passport - 50 x 70 mm</option>
+<option value="uae">UAE - Visa / Emirates ID - 35 x 45 mm</option>
+<option value="schengen">Schengen / Europe Visa - 35 x 45 mm</option>
+</select>
+
+<label>Select Print Quality (DPI)</label>
+<select id="dpi">
+<option value="300">300 DPI - Normal Print (Recommended)</option>
+<option value="600">600 DPI - High Quality Print</option>
+<option value="150">150 DPI - For Online Upload</option>
+</select>
+
+<button onclick="calc()">Calculate My Photo Size</button>
+
+<div class="result" id="res">
+<h2 id="resTitle">Your Size</h2>
+<div class="grid">
+<div class="box"><b>Size in MM</b><span id="mm">-</span></div>
+<div class="box"><b>Size in Inches</b><span id="inch">-</span></div>
+<div class="box"><b>Size in Pixels</b><span id="px">-</span></div>
+<div class="box"><b>Background</b><span>White</span></div>
+</div>
+<p id="tip" style="margin-top:12px"></p>
+</div>
+</div>
+
+<div class="card">
+<h2>Passport Photo Size Chart - All Countries</h2>
+<table>
+<tr><th>Country</th><th>Size (MM)</th><th>Size (Inches)</th></tr>
+<tr><td>Pakistan</td><td>35 x 45 mm</td><td>1.38 x 1.77 inch</td></tr>
+<tr><td>USA</td><td>51 x 51 mm</td><td>2 x 2 inch</td></tr>
+<tr><td>UK</td><td>35 x 45 mm</td><td>1.38 x 1.77 inch</td></tr>
+<tr><td>India</td><td>51 x 51 mm</td><td>2 x 2 inch</td></tr>
+<tr><td>Canada</td><td>50 x 70 mm</td><td>1.97 x 2.75 inch</td></tr>
+<tr><td>UAE / Schengen</td><td>35 x 45 mm</td><td>1.38 x 1.77 inch</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>How To Use This Calculator?</h2>
+<p><b>Step 1:</b> Select your country from the list above.<br>
+<b>Step 2:</b> Select DPI. If you want to print, select 300 DPI. If you want to upload online, select 150 DPI.<br>
+<b>Step 3:</b> Click Calculate. You will get size in mm, inches and pixels.</p>
+<div class="note"><b>Pro Tip:</b> Always take your photo in daylight, with a plain white background, no glasses, and face straight to the camera. 80% of rejections happen because of background and shadows, not size.</div>
+</div>
+
+<div class="card">
+<h2>What Is Passport Photo Size In Pixels?</h2>
+<p>Studios ask for pixels, offices ask for mm, and online forms ask for inches. It creates confusion. Here is the simple formula we use:</p>
+<p><b>Pixels = Inches x DPI</b><br>Example: For Pakistan 35x45mm = 1.38 x 1.77 inch. At 300 DPI, it becomes <b>413 x 531 pixels</b>. Our calculator does this math for you automatically.</p>
+<p><b>Important:</b> This calculator gives you the official size, but final acceptance always depends on the passport office's latest rules. If you are applying for a visa, always double-check the embassy website once.</p>
+</div>
+
+<div class="card">
+<h2>Frequently Asked Questions</h2>
+<p><b>Q: Pakistan passport photo size is what?</b><br>A: 35mm x 45mm, white background, face must be 70-80% of photo.</p>
+<p><b>Q: Can I use a mobile photo for passport?</b><br>A: Yes, if it is clear, high quality, and white background. Use 300 DPI size from above.</p>
+<p><b>Q: How many photos can I print on 4x6 paper?</b><br>A: You can print 4 photos of 35x45mm size on one 4x6 inch paper. That saves money.</p>
+<p>Try our other tools: <a href="image-size-calculator.html">Image Size Calculator</a> | <a href="instagram-post-size-calculator.html">Instagram Post Size Calculator</a> | <a href="wallpaper-size-calculator.html">Wallpaper Size Calculator</a></p>
+</div>
+
+</div>
+<footer>
+<div class="footer-links"><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy-policy.html">Privacy Policy</a></div>
+<p>© 2026 SizeCalcHub - Free Calculators For Everyone</p>
+</footer>
+
+<script>
+function calc(){
+var c=document.getElementById('country').value;
+var dpi=parseInt(document.getElementById('dpi').value);
+var sizes={pakistan:[35,45,"Pakistan Passport / CNIC - 35 x 45 mm"],usa:[51,51,"USA Passport / Visa - 2 x 2 inch"],uk:[35,45,"UK Passport - 35 x 45 mm"],india:[51,51,"India Passport - 51 x 51 mm"],canada:[50,70,"Canada Passport - 50 x 70 mm"],uae:[35,45,"UAE Visa - 35 x 45 mm"],schengen:[35,45,"Schengen Visa - 35 x 45 mm"]};
+var s=sizes[c];
+var mmW=s[0], mmH=s[1];
+var inchW=(mmW/25.4).toFixed(2), inchH=(mmH/25.4).toFixed(2);
+var pxW=Math.round(inchW*dpi), pxH=Math.round(inchH*dpi);
+document.getElementById('res').style.display='block';
+document.getElementById('resTitle').innerText=s[2];
+document.getElementById('mm').innerText=mmW+" x "+mmH+" mm";
+document.getElementById('inch').innerText=inchW+" x "+inchH+" inch";
+document.getElementById('px').innerText=pxW+" x "+pxH+" px";
+document.getElementById('tip').innerText="At "+dpi+" DPI, your photo should be "+pxW+" x "+pxH+" pixels. Take it to any studio and tell them this size - they will understand instantly.";
+document.getElementById('res').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body>
+</html>
