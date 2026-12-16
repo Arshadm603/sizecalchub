@@ -11,6 +11,7 @@
 <meta property="og:description" content="Find your country's exact passport photo size in mm, inches and pixels. Free, instant, no signup.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sizecalchub.pages.dev/passport-photo-size-calculator.html">
+  <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -74,7 +75,7 @@
 <div class="box"><b>Size in MM</b><span id="mm">-</span></div>
 <div class="box"><b>Size in Inches</b><span id="inch">-</span></div>
 <div class="box"><b>Size in Pixels</b><span id="px">-</span></div>
-<div class="box"><b>Background</b><span>White</span></div>
+<div class="box"><b>Background</b><span id="bg">White</span></div>
 </div>
 <p id="tip" style="margin-top:12px"></p>
 </div>
@@ -130,7 +131,7 @@ var sizes={pakistan:[35,45,"Pakistan Passport / CNIC - 35 x 45 mm"],usa:[51,51,"
 var s=sizes[c];
 var mmW=s[0], mmH=s[1];
 var inchW=(mmW/25.4).toFixed(2), inchH=(mmH/25.4).toFixed(2);
-var pxW=Math.round(inchW*dpi), pxH=Math.round(inchH*dpi);
+var pxW=Math.round((mmW/25.4)*dpi), pxH=Math.round((mmH/25.4)*dpi);
 document.getElementById('res').style.display='block';
 document.getElementById('resTitle').innerText=s[2];
 document.getElementById('mm').innerText=mmW+" x "+mmH+" mm";
