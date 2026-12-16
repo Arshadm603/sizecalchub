@@ -10,6 +10,8 @@
 <meta property="og:title" content="Wallpaper Size Calculator - Mobile & PC">
 <meta property="og:description" content="Find perfect wallpaper size for your phone & PC. No blur, no crop.">
 <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sizecalchub.pages.dev/wallpaper-size-calculator.html">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 *{box-sizing:border-box}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:#f6f7f9;color:#1a1a1a;line-height:1.6}header{background:#fff;padding:14px 16px;text-align:center;box-shadow:0 1px 5px rgba(0,0,0,.06)}header a{color:#111;text-decoration:none;font-weight:800}main{max-width:720px;margin:0 auto;padding:16px}h1{font-size:28px;line-height:1.25;text-align:center;margin:10px 0 8px} .sub{text-align:center;color:#555;margin:0 0 16px}.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 12px rgba(0,0,0,.06)}label{font-weight:700;font-size:13px;display:block;margin-top:14px}select,input{width:100%;padding:13px;border:1.5px solid #ddd;border-radius:10px;font-size:16px;margin-top:6px} .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btn{display:block;width:100%;background:#2563eb;color:#fff;border:0;padding:14px;border-radius:10px;font-size:17px;font-weight:800;margin-top:16px;cursor:pointer}.result{background:#eef2ff;border:1px solid #c7d2fe;border-radius:12px;padding:16px;margin-top:16px;text-align:center;display:none}.result b{font-size:26px}.btn2{display:inline-block;background:#16a34a;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:8px 6px 0}.btn3{display:inline-block;background:#f59e0b;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:8px 6px 0}table{width:100%;border-collapse:collapse;background:#fff;margin-top:12px}th,td{border:1px solid #e5e7eb;padding:10px;text-align:left;font-size:14px}th{background:#f3f4f6}h2{margin-top:28px;font-size:22px}h3{font-size:18px}.faq{background:#fff;border-radius:12px;padding:14px;margin-top:10px}footer{text-align:center;color:#777;font-size:13px;padding:20px}footer a{color:#2563eb;text-decoration:none;margin:0 6px}
 @media(max-width:500px){h1{font-size:24px}.row{grid-template-columns:1fr}}
@@ -25,7 +27,7 @@
 <p class="sub">Find the perfect wallpaper size for your Mobile, iPhone & PC. No blur, no crop, no stretch.</p>
 
 <div style="text-align:center">
-<a class="btn2" href="/aspect-ratio-calculator.html">🔥 Try Aspect Ratio Calculator</a>
+<a class="btn2" href="/index.html">🔥 Try Aspect Ratio Calculator</a>
 <a class="btn3" href="/image-size-calculator.html">🖼️ Try Image Size Calculator</a>
 </div>
 
@@ -35,7 +37,7 @@
 <option value="1080|2400|Android Phone (1080 x 2400)">📱 Android Phone - 1080 x 2400</option>
 <option value="1179|2556|iPhone 14 / 15 - 1179 x 2556">🍎 iPhone 14 / 15 - 1179 x 2556</option>
 <option value="1290|2796|iPhone 14 Pro Max - 1290 x 2796">🍎 iPhone Pro Max - 1290 x 2796</option>
-<option value="1440|2560|Samsung Galaxy - 1440 x 2560">📱 Samsung Galaxy - 1440 x 2560</option>
+<option value="1440|2560|Samsung Galaxy - 1440 x 2560">📱 Samsung Galaxy - 1440 x 3088</option>
 <option value="1920|1080|Desktop / Laptop Full HD - 1920 x 1080">💻 Laptop / PC Full HD - 1920 x 1080</option>
 <option value="3840|2160|4K Monitor - 3840 x 2160">🖥️ 4K Monitor - 3840 x 2160</option>
 <option value="custom|custom|Custom Size">✏️ Custom Size - I Will Enter Myself</option>
@@ -99,7 +101,7 @@ if(v[0]!=='custom'){document.getElementById('w').value=v[0];document.getElementB
 function gcd(a,b){return b==0?a:gcd(b,a%b)}
 function calc(){
 let w=+document.getElementById('w').value, h=+document.getElementById('h').value;
-let dev=document.getElementById('device').value.split('|')[2];
+let dev=document.getElementById('device').options[document.getElementById('device').selectedIndex].text.split('-')[0].trim();
 if(!w||!h){alert('Please enter width and height');return}
 let g=gcd(w,h);let r=(w/g)+':'+(h/g);
 let quality = w>=3840 ? 'Ultra HD 4K Quality - Bilkul Sharp' : w>=1920 ? 'Full HD Quality - Bilkul Clear' : w>=1080 ? 'HD Quality - Achi Lagegi' : 'Low Quality - Blur Ho Sakti Hai';
